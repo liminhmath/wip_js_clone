@@ -1,0 +1,71 @@
+{
+  "title": "Upgrade to PRO",
+  "cards": [
+    {
+      "id": 1,
+      "icon": "🧊",
+      "name": "Streak Freezes",
+      "text": "Protect your streak when you miss a day"
+    },
+    {
+      "id": 2,
+      "icon": "🚧",
+      "name": "Support WIP",
+      "text": "Fund on-going development of the WIP platform"
+    },
+    {
+      "id": 3,
+      "icon": "🎁",
+      "name": "Deals",
+      "text": "Get huge discounts on many apps and services"
+    },
+    {
+      "id": 4,
+      "icon": "🛠️",
+      "name": "Unlimited Projects",
+      "text": "Add as many projects as you want"
+    },
+    {
+      "id": 5,
+      "icon": "🔥",
+      "name": "Dark Mode",
+      "text": "Enable Dark Mode throughout the website"
+    },
+    {
+      "id": 6,
+      "icon": "💎",
+      "name": "Pro Badge",
+      "text": "Show off your support with the Pro badge"
+    },
+    {
+      "id": 7,
+      "icon": "📊",
+      "name": "Shipping Stats",
+      "text": "Get detailed stats on your productivity"
+    },
+    {
+      "id": 8,
+      "icon": "💰",
+      "name": "Commit",
+      "text": "Make a financial commitment to achieve your goals"
+    },
+    {
+      "id": 9,
+      "icon": "⛔️",
+      "name": "Hide Ads",
+      "text": "Disable all ads on the website"
+    },
+    {
+      "id": 10,
+      "icon": "🔒",
+      "name": "Private Projects",
+      "text": "Hide your projects from the public"
+    },
+    {
+      "id": 11,
+      "icon": "🔇",
+      "name": "Mute Users",
+      "text": "Mute users from your feed"
+    }
+  ]
+}

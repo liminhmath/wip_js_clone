@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/newest.css">
+    <title>Newest</title>
+</head>
+<body>
+    <!-- Left side -->
+    <div class="left-side" id="sidebar_icons"></div>
+    <!-- //Left side -->
+
+    <!-- Right side -->
+    <div class="right-side">
+        <!-- Right content -->
+        <div class="right-content">
+            <!-- Left bar -->
+            <div class="left-bar">
+                <div class="head">   
+                    <a href="../pages/newest.html" class="tab active">Newest</a>
+                    <a href="../pages/unanswered.html" class="tab">Unanswered</a>
+                    <a href="../pages/popular.html" class="tab">Popular</a>
+                </div>
+                <div id="post"></div>
+            </div>
+            <!-- //Left bar -->
+
+            <!-- Right bar -->
+            <div class="right-bar">
+                <div class="search-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" data-slot="icon" class="size-4 shrink-0 text-gray-500 peer-focus:text-blue-500">
+                        <path fill-rule="evenodd" d="M9.965 11.026a5 5 0 1 1 1.06-1.06l2.755 2.754a.75.75 0 1 1-1.06 1.06l-2.755-2.754ZM10.5 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Z" clip-rule="evenodd"></path>
+                    </svg>
+                    <input type="text" placeholder="Search">
+                </div>
+                <!-- New to WIP? -->
+                <div class="box-text">
+                    <div class="name-title">New to WIP?</div>
+                    <div class="sub-title">We're a group of makers shipping together. We help each other stay accountable and reach our goals.</div>
+                    <a href="#" class="btn-join-now">Join now</a>
+                </div>
+                <!-- //New to WIP? -->
+
+                <!-- Button write post -->
+                <div class="box-post">
+                    <div class="btn-write-post">Write a post</div>
+                </div>
+                <!-- //Button write post -->
+
+                <!-- Most helpful this month -->
+                <div id="helpful_month"></div>
+                <!-- //Most helpful this month -->
+
+                <!-- Topic -->
+                <div id="topics"></div>
+                <!-- //Topic -->
+            </div>
+        </div>
+         <!-- //Right content -->
+    </div>
+    <!-- //Right side -->
+
+    <!-- Pop up -->
+    <div id="popup"></div>
+    <!-- //Popup -->
+    <script type="module" src="../js/newest.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "popup": {
+    "logo": {
+      "image": "../images/logo-wip.svg",
+      "name": "WIP"
+    },
+    "title": {
+      "top": "Join the maker Community",
+      "bottom": "Surround yourself with other successful indie makers sharing the same goals"
+    },
+    "buttons": {
+      "join": "Join Now",
+      "login": "Log in"
+    },
+    "members": {
+      "label": "Join 3,688 makers",
+      "avatars": [
+        { "id": 1, "src": "../images/nary.jpg", "alt": "avatar1" },
+        { "id": 2, "src": "../images/nita.jpg", "alt": "avatar2" },
+        { "id": 3, "src": "../images/gege.jpg", "alt": "avatar3" },
+        { "id": 4, "src": "../images/phavy.jpg", "alt": "avatar4" },
+        { "id": 5, "src": "../images/hour.jpg", "alt": "avatar5" },
+        { "id": 6, "src": "../images/chit.jpg", "alt": "avatar6" },
+        { "id": 7, "src": "../images/nich.webp", "alt": "avatar7" },
+        { "id": 8, "src": "../images/kanika.jpg", "alt": "avatar8" }
+      ]
+    },
+    "features": [
+      {
+        "id": 1,
+        "class": "ship",
+        "title": "✅ Ship every day",
+        "description": "Build a habit of shipping by sharing your daily, incremental progress"
+      },
+      {
+        "id": 2,
+        "class": "learn",
+        "title": "👀 Learn from others",
+        "description": "See how other makers are growing their business"
+      },
+      {
+        "id": 3,
+        "class": "community",
+        "title": "🎟 Curated community",
+        "description": "Members are invited by existing members"
+      },
+      {
+        "id": 4,
+        "class": "feedback",
+        "title": "💬 Get feedback",
+        "description": "Receive outside perspective when you need it"
+      },
+      {
+        "id": 5,
+        "class": "weeklyhangouts",
+        "title": "👋 Weekly hangouts",
+        "description": "Connect with others through weekly video hangouts"
+      },
+      {
+        "id": 6,
+        "class": "discounts",
+        "title": "🤑 Exclusive discounts",
+        "description": "Get access to our members-only perks and discounts"
+      }
+    ]
+  }
+}

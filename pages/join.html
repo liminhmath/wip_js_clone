@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Join</title>
+    <link rel="icon" href="../images/logo-wip.svg">
+    <link rel="stylesheet" href="../css/join.css">
+</head>
+<body>
+    <!-- Main-content -->
+    <div class="main-content">
+        <!-- Left side -->
+        <div class="left">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../images/logo-wip.svg" alt="wiplogo">
+                </a>
+                <h1>WIP</h1>
+            </div>
+            <div class="subscribe">
+                <h2>Subscribe to WIP Pro Membership</h2>
+                <div class="price">
+                    <span class="cost">US$29.00</span>
+                    <span class="per-month">per <br>month</span>
+                    <span class="per-year"><s>$29.00</s> $16.58 / month billed annually</span>
+                </div>
+            </div>
+
+            <div class="membership">
+                <div class="membership-top">
+                    <div class="membership-left">
+                        <span>WIP Pro Membership</span>
+                        <span>Billed monthly</span>
+                    </div>
+                    <span class="membership-price">US$29.00</span>
+                </div>
+                <div class="membership-bot">
+                    <label class="switch">
+                        <input type="checkbox" id="annualToggle">
+                        <span class="slider">
+                            <span class="knob"></span>
+                        </span>
+                    </label>
+                    <span class="save">Save $149</span>
+                    <span> with annual billing</span>
+                    <span class="bill">$16.58/month</span>
+                </div>
+            </div>
+            <div class="total">
+                <div class="divider"></div>
+                <div class="sub-total">
+                    <span>Subtotal</span>
+                    <span class="sub-total-price" id="subtotalPrice">$29.00</span>
+                </div>
+                <div class="divider"></div>
+                <div class="due">
+                    <span>Total due today</span>
+                    <span class="due-price" id="duePrice">$29.00</span>
+                </div>
+            </div>
+        </div>
+        <!-- //Left side -->
+
+        <!-- Right side -->
+        <div class="right">
+            <div class="header">
+                Contact information
+            </div>
+            <div class="email">
+                <p>Email</p>
+                <input class="email-box" type="email" placeholder="email@example.com">
+            </div>
+            <div class="payment">
+                <h1>Payment method</h1>
+
+                <div class="payment-method">
+                    <div class="payment-header">
+                        <img src="../images/card.svg" alt="card">
+                        <span>Card</span>
+                    </div>
+
+                    <div class="payment-body">
+                        <p class="card-header">Card Information</p>
+                        <div class="card-number">
+                            <input type="text" placeholder="1234 1234 1234 1234">
+                            <div class="payment-avatar">
+                                <img src="../images/visa.svg" alt="visa">
+                                <img src="../images/mastercard.svg" alt="mastercard">
+                                <img src="../images/amex.svg" alt="amex">
+                                <img src="../images/unionpay.svg" alt="jcb">
+                            </div>
+                        </div>
+                        <div class="date-cvv">
+                            <input type="text" placeholder="MM / YY">
+                            <div class="cvv">
+                                <input type="text" placeholder="CVC">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 20">
+                                    <path d="M25.2061 0.00488281C27.3194 0.112115 29 1.85996 29 4V11.3291C28.5428 11.0304 28.0336 10.8304 27.5 10.7188V8H1.5V16C1.5 17.3807 2.61929 18.5 4 18.5H10.1104V20H4L3.79395 19.9951C1.7488 19.8913 0.108652 18.2512 0.00488281 16.2061L0 16V4C0 1.85996 1.68056 0.112115 3.79395 0.00488281L4 0H25L25.2061 0.00488281ZM4 1.5C2.61929 1.5 1.5 2.61929 1.5 4V5H27.5V4C27.5 2.61929 26.3807 1.5 25 1.5H4Z" fill-rule="evenodd"/>
+                                    <path d="M27.5 12.7988C28.3058 13.1128 28.7725 13.7946 28.7725 14.6406C28.7722 15.4002 28.2721 15.9399 27.6523 16.1699C28.1601 16.3319 28.6072 16.6732 28.8086 17.2207C28.3597 18.6222 27.1605 19.6862 25.6826 19.9404C24.8389 19.7707 24.1662 19.2842 23.834 18.5H25C25.0914 18.5 25.1816 18.4939 25.2705 18.4844C25.5434 18.7862 25.9284 18.9501 26.3623 18.9502C27.142 18.9501 27.6922 18.5297 27.6924 17.79C27.6923 17.4212 27.5473 17.1544 27.2998 16.9795C27.4281 16.6786 27.5 16.3478 27.5 16V15.0527C27.5397 14.9481 27.5625 14.8309 27.5625 14.7002C27.5625 14.5657 27.5399 14.4422 27.5 14.3311V12.7988Z"/>
+                                    <path d="M14.25 12.67H15.22V18.83H16.88V19.9H12.11V18.83H13.99V14.92H12.15V13.99L12.88 13.93C13.78 13.86 14.18 13.58 14.25 12.67Z"/>
+                                    <path d="M17.8161 18.86L19.6161 17.38C20.5961 16.58 21.4761 15.87 21.4761 14.97C21.4761 14.23 21.0161 13.7 20.2561 13.7C19.5061 13.7 19.0161 14.29 19.0161 15C19.0161 15.23 19.0561 15.46 19.1361 15.68H17.9461C17.8461 15.39 17.8161 15.2 17.8161 14.93C17.8161 13.58 18.9261 12.61 20.2861 12.61C21.7861 12.61 22.7461 13.54 22.7461 14.89C22.7461 16.16 21.7861 17.03 20.7761 17.83L19.5761 18.78H22.8361V19.9H17.8161V18.86Z"/>
+                                    <path d="M26.3822 20.01C24.9722 20.01 23.8522 19.25 23.6422 17.81L24.8722 17.58C24.9922 18.45 25.6022 18.95 26.3622 18.95C27.1422 18.95 27.6922 18.53 27.6922 17.79C27.6922 17.05 27.1122 16.72 26.2822 16.72H25.5722V15.67H26.3022C27.0622 15.67 27.5622 15.34 27.5622 14.7C27.5622 14.07 27.1022 13.68 26.3922 13.68C25.6422 13.68 25.1322 14.18 24.9822 14.92L23.8122 14.76C24.0022 13.55 24.9822 12.61 26.4322 12.61C27.8822 12.61 28.7722 13.47 28.7722 14.64C28.7722 15.4 28.2722 15.94 27.6522 16.17C28.3422 16.39 28.9222 16.94 28.9222 17.89C28.9222 19.04 27.9522 20.01 26.3822 20.01Z"/>
+                                    <path d="M15.2207 18.5V18.8301H16.8799V19.9004H12.1104V18.8301H13.9902V18.5H15.2207Z"/>
+                                    <path d="M19.9307 18.5L19.5762 18.7803H22.8369V19.9004H17.8164V18.8604L18.2549 18.5H19.9307Z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="cardholder-name">
+                            <p class="card-header">Cardholder Name</p>
+                            <input type="text" placeholder="Full name on card">
+                        </div>
+                        <div class="country">
+                            <p class="card-header">Country or region</p>
+                            <select>
+                                <option>Cambodia</option>
+                                <option>Korea</option>
+                                <option>Japan</option>
+                                <option>France</option>
+                                <option>Switz</option>
+                                <option>Germany</option>
+                                <option>China</option>
+                                <option>US</option>
+                                <option>England</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="save-information">
+                    <div class="checkbox">
+                        <input type="checkbox">
+                        <span>Save my information for faster checkout</span>
+                    </div>
+                    <p>Pay securely at WIP and everywhere <a href="#">Link</a> is accepted.</p>
+                </div>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" value="Continue">
+                <span>I agree to WIP's <a href="#">Terms of Service.</a></span>
+            </div>
+
+            <div class="subscribe-btn">
+                Subscribe
+            </div>
+
+            <div class="authorize">
+                By subscribing, you authorize WIP to charge you according to the terms until you cancel.
+            </div>
+
+            <div class="powered-by-stripe">
+                Powered by
+                <svg xmlns="http://www.w3.org/2000/svg" width="35" height="30" viewBox="0 0 36 15" fill="#9ca3af">
+                    <path d="M32.956 7.925c0-2.313-1.12-4.138-3.261-4.138-2.15 0-3.451 1.825-3.451 4.12 0 2.719 1.535 4.092 3.74 4.092 1.075 0 1.888-.244 2.502-.587V9.605c-.614.307-1.319.497-2.213.497-.876 0-1.653-.307-1.753-1.373h4.418c0-.118.018-.588.018-.804zm-4.463-.859c0-1.02.624-1.445 1.193-1.445.55 0 1.138.424 1.138 1.445h-2.33zM22.756 3.787c-.885 0-1.454.415-1.77.704l-.118-.56H18.88v10.535l2.259-.48.009-2.556c.325.235.804.57 1.6.57 1.616 0 3.089-1.302 3.089-4.166-.01-2.62-1.5-4.047-3.08-4.047zm-.542 6.225c-.533 0-.85-.19-1.066-.425l-.009-3.352c.235-.262.56-.443 1.075-.443.822 0 1.391.922 1.391 2.105 0 1.211-.56 2.115-1.39 2.115zM18.04 2.766V.932l-2.268.479v1.843zM15.772 3.94h2.268v7.905h-2.268zM13.342 4.609l-.144-.669h-1.952v7.906h2.259V6.488c.533-.696 1.436-.57 1.716-.47V3.94c-.289-.108-1.346-.307-1.879.669zM8.825 1.98l-2.205.47-.009 7.236c0 1.337 1.003 2.322 2.34 2.322.741 0 1.283-.135 1.581-.298V9.876c-.289.117-1.716.533-1.716-.804V5.865h1.716V3.94H8.816l.009-1.96zM2.718 6.235c0-.352.289-.488.767-.488.687 0 1.554.208 2.241.578V4.202a5.958 5.958 0 0 0-2.24-.415c-1.835 0-3.054.957-3.054 2.557 0 2.493 3.433 2.096 3.433 3.17 0 .416-.361.552-.867.552-.75 0-1.708-.307-2.467-.723v2.15c.84.362 1.69.515 2.467.515 1.879 0 3.17-.93 3.17-2.548-.008-2.692-3.45-2.213-3.45-3.225z"/>
+                </svg>
+                <span class="divd"></span>
+                <span>Terms</span>
+                <span>Privacy</span>
+            </div>
+        </div>
+        <!-- //right side -->
+
+    </div>
+    <!-- //Main-content -->
+</body>
+</html>

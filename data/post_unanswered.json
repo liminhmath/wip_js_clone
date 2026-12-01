@@ -1,0 +1,294 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "author": {
+        "name": "Musharof Chowdhury",
+        "username": "@musharof",
+        "avatar": "../images/musharof.webp",
+        "isPro": true,
+        "bio": "Love to make stuff for the web and 🤔 thought leader\n🚀 jingmuy.com\n✨ portfolio.com\n🧊 design.com\n🥞 ui.com\n🔔 forms.com\nand More ...🤔",
+        "socials": [
+          "../images/popup-icon1.webp",
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": "MILESTONE",
+      "title": "Introducing Tailgrids 3.0",
+      "caption": "TailGrids 3.0 is a major upgrade of the TailGrids ecosystem, focused on helping developers build modern web apps faster with better performance, flexibility, and developer experience. At its core, TailGrids remains a React UI component library built with Tailwind CSS, but version 3.0 significantl...",
+      "replies": []
+    },
+    {
+      "id": 2,
+      "author": {
+        "name": "Alex",
+        "username": "@alexsdev",
+        "avatar": "../images/alex.webp",
+        "isPro": true,
+        "bio": "Love to build new projects",
+        "socials": [
+          "../images/popup-3.svg"
+        ]
+      },
+      "tag": "MILESTONE",
+      "title": "Day 1: launched the first version of tile claiming on the globe",
+      "caption": "Started working on GlobeClaim today. Goal is to rethink how projects get discovered - instead of directories, everything exists on a 3D globe. Today I shipped the first version of the claiming system: you can select tiles and attach a project to them. Still very basic, but...",
+      "replies": []
+    },
+    {
+      "id": 3,
+      "author": {
+        "name": "Pavel Yuruts",
+        "username": "@PavelYuruts",
+        "avatar": "../images/py.svg",
+        "isPro": true,
+        "bio": "Interface designer and Webflow developer.\nHardcore gamer,\nanime/manga fan.",
+        "socials": [
+          "../images/popup-icon1.webp",
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": "MILESTONE",
+      "title": "Release paid version",
+      "caption": "Almost two weeks have passed since I've released 1.1.0 version. I was planning to start building the paid version of the app but I've been lacking motivation. So, it's time to stop procrastinating. Currently the app is free to use. But this milestone is about developing and releasing a couple o...",
+      "replies": [
+        {
+          "name": "Lim Sovannary",
+          "username": "@jing muy",
+          "avatar": "../images/nary.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 2
+    },
+    {
+      "id": 4,
+      "author": {
+        "name": "Lay ly Heng",
+        "username": "@gege",
+        "avatar": "../images/gege.jpg",
+        "isPro": true,
+        "bio": "Software developer, motorcycle rider.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": null,
+      "title": "First experience with Claude Code — is this normal?",
+      "caption": "Hey, guys! Today I've bought an LLM subscription for the first time (Claude Pro plan) and wanted to give it a go on a real project task. I've been watching Claude Code videos for quite a while, read the docs (regarding Claude Code in desktop app though), and, well,...",
+      "replies": [
+        {
+          "name": "Lim Sovannary",
+          "username": "@jing muy",
+          "avatar": "../images/nary.jpg",
+          "isPro": true
+        },
+        {
+          "name": "Ra Chit",
+          "username": "@Chit",
+          "avatar": "../images/chit.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 3
+    },
+    {
+      "id": 5,
+      "author": {
+        "name": "Yem Kanika",
+        "username": "@nyka",
+        "avatar": "../images/kanyka.jpg",
+        "isPro": true,
+        "bio": "Software developer, motorcycle rider.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": null,
+      "title": "What's the best cost effective platform to send broadcasted emails via API?",
+      "caption": "Hey WIPers👋🏻 What's the best cost effective platform to send broadcasted emails via API? I use EmailOctopus and I'm happy but it doesn't let you create emails via API (Broadcast) so I'd need to migrate I don't dare to use Amazon SES (too many things to set up and potential deliverability issue......",
+      "replies": [
+        {
+          "name": "Lim Sovannary",
+          "username": "@jing muy",
+          "avatar": "../images/nary.jpg",
+          "isPro": true
+        },
+        {
+          "name": "Ra chit",
+          "username": "@Chit",
+          "avatar": "../images/chit.jpg",
+          "isPro": true
+        },
+        {
+          "name": "Mit Sensonita",
+          "username": "@taataa",
+          "avatar": "../images/nita.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 3
+    },
+    {
+      "id": 6,
+      "author": {
+        "name": "Kiv Seavhour",
+        "username": "@seavhour",
+        "avatar": "../images/hour.jpg",
+        "isPro": true,
+        "bio": "Software developer, motorcycle.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": null,
+      "title": "Looking to add value to your startup or project!",
+      "caption": "Hi all, I've been building like crazy for the last year after leaving my last role as a startup CTO but I have not been able to turn it into a sustainable income source. If you have any paid work opportunities, I'd love to chat. I'm an experience software engineer, startup founder, startup CTO,...",
+      "replies": [
+        {
+          "name": "phavy",
+          "username": "@phavy",
+          "avatar": "../images/phavy.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 2
+    },
+    {
+      "id": 7,
+      "author": {
+        "name": "Pha Vy",
+        "username": "@vyvy",
+        "avatar": "../images/phavy.jpg",
+        "isPro": true,
+        "bio": "Indiehacking and in the tech hospitality industry since 2009\n\nJobBoardSearch.com 🔎\nJomres-Plugins\nVillasMediterranean\nTouristItinerary\nReviewReplyAI",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": null,
+      "title": "How are you using OpenClaw?",
+      "caption": "Just curious for inspiration. Seems it's getting safer as they're patching vulnerabilities so considering trying it out!...",
+      "replies": [
+        {
+          "name": "Lim Sovannary",
+          "username": "@jing muy",
+          "avatar": "../images/nary.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 4
+    },
+    {
+      "id": 8,
+      "author": {
+        "name": "Som Visal",
+        "username": "@visal",
+        "avatar": "../images/vatana.jpg",
+        "isPro": true,
+        "bio": "Software developer, motorcycle rider.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": null,
+      "title": "Are there any gettoby.com or workona.com users out there?",
+      "caption": "I'm working on a successor product that does exactly the same thing but it's a little bit more modern and incorporates some basic AI capabilities for free ($0). Anyone interested in joining the alpha and providing feedback? The genesis of this project was that Toby increased their annual from 2...",
+      "replies": [],
+      "replyCount": 0
+    },
+    {
+      "id": 9,
+      "author": {
+        "name": "Kirill Zubovsky",
+        "username": "@k2z",
+        "avatar": "../images/k2z.webp",
+        "isPro": true,
+        "bio": "Software developer, motorcycle rider.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": "MILESTONE",
+      "title": "Is this good or bad?",
+      "caption": "90k impressions for a website that I built in an hour. I'd like to make it 900k now, but I also don't want to spend a ton of time, especially given that Google as a tool seems to be quickly yielding to agents...",
+      "replies": [
+        {
+          "name": "Ly Heng",
+          "username": "@gege",
+          "avatar": "../images/gege.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 3
+    },
+    {
+      "id": 10,
+      "author": {
+        "name": "Kirill Zubovsky",
+        "username": "@k2z",
+        "avatar": "../images/k2z.webp",
+        "isPro": true,
+        "bio": "I enjoy intelligent conversations, but also would rather be alone on a quiet walk in the woods.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": "MILESTONE",
+      "title": "Drop it like it's hot!",
+      "caption": "Another TODO app nobody is using is here #postal  Download while supplies last. Support your overworked bearded developer friend so he sees the light at the end of the tunnel to work some more. Add todos, mark them complete, feel good. It's that simple. Also, your agents can use it too now. Just ...",
+      "replies": [
+        {
+          "name": "Kiv Seavhour",
+          "username": "@Seavhour",
+          "avatar": "../images/hour.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 3
+    },
+    {
+      "id": 11,
+      "author": {
+        "name": "Alberto Gallego",
+        "username": "@albertogalca",
+        "avatar": "../images/user-pf.webp",
+        "isPro": true,
+        "bio": "Software writer",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": "TRENDING",
+      "title": "How are you handling licenses with Lemon Squeezy when submitting apps to distributors like The App Hub?",
+      "caption": "I'm in the process of submitting my app to The App Squad and similar app distributors, and I've run into a limitation with Lemon Squeezy. I use Lemon Squeezy to handle licenses in my app, which works well overall, but it does not allow generating licenses in bulk. Because of this, I can't provide...",
+      "replies": [],
+      "replyCount": 0
+    },
+    {
+      "id": 12,
+      "author": {
+        "name": "Pero Ma",
+        "username": "@peta",
+        "avatar": "../images/chris.webp",
+        "isPro": true,
+        "bio": "Software developer, motorcycle rider.",
+        "socials": [
+          "../images/popup-icon2.webp"
+        ]
+      },
+      "tag": "TRENDING",
+      "title": "Looking to add value to your startup or project!",
+      "caption": "Hi all, I've been building like crazy for the last year after leaving my last role as a startup CTO but I have not been able to turn it into a sustainable income source. If you have any paid work opportunities, I'd love to chat. I'm an experience software engineer, startup founder, startup CTO,...",
+      "replies": [
+        {
+          "name": "Vatana",
+          "username": "@vatana",
+          "avatar": "../images/vatana.jpg",
+          "isPro": true
+        }
+      ],
+      "replyCount": 3
+    }
+  ]
+}

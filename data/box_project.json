@@ -1,0 +1,35 @@
+{
+  "projects": {
+    "title": "New Projects",
+    "items": [
+      {
+        "id": 1,
+        "image": "images/pro-img1.svg",
+        "name": "theaquest.com",
+        "caption": "personal site to log my life and share my building journey"
+      },
+      {
+        "id": 2,
+        "image": "images/pro-img2.svg",
+        "name": "Blog - Writing",
+        "caption": "Logging some writings ideas / content"
+      },
+      {
+        "id": 3,
+        "image": "images/pro-img3.webp",
+        "name": "AltCaption",
+        "caption": "Alt text, but make it good."
+      },
+      {
+        "id": 4,
+        "image": "images/pro-img4.webp",
+        "name": "Tailgrids",
+        "caption": "React Tailwind CSS UI components, blocks and templates"
+      }
+    ],
+    "show_more": {
+      "label": "Show more",
+      "href": "#"
+    }
+  }
+}

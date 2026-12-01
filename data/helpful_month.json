@@ -1,0 +1,97 @@
+{
+  "helpful_month": {
+    "title": "Most helpful this month",
+    "items": [
+      {
+        "id": 1,
+        "pill_class": "w-16",
+        "avatar": "../images/nary.jpg",
+        "alt": "nary",
+        "name": "Nary",
+        "score": "14 👏",
+        "score_badge": true
+      },
+      {
+        "id": 2,
+        "pill_class": "w-10",
+        "avatar": "../images/pf-user1.webp",
+        "alt": "Carl Poppa",
+        "name": "Carl Poppa",
+        "score": "10 👏",
+        "score_badge": false
+      },
+      {
+        "id": 3,
+        "pill_class": "w-7",
+        "avatar": "../images/pf-user2.webp",
+        "alt": "John Urbank",
+        "name": "John Urbank",
+        "score": "9 👏",
+        "score_badge": false
+      },
+      {
+        "id": 4,
+        "pill_class": "w-8",
+        "avatar": "../images/pf-user3.svg",
+        "alt": "John Urbank",
+        "name": "luca",
+        "score": "10 👏",
+        "score_badge": false
+      },
+      {
+        "id": 5,
+        "pill_class": "w-9",
+        "avatar": "../images/pf-user4.webp",
+        "alt": "John Urbank",
+        "name": "Julien Le Coupanec",
+        "score": "10 👏",
+        "score_badge": false
+      },
+      {
+        "id": 6,
+        "pill_class": "w-11",
+        "avatar": "../images/pf-user5.webp",
+        "alt": "John Urbank",
+        "name": "Rod",
+        "score": "7 👏",
+        "score_badge": false
+      },
+      {
+        "id": 7,
+        "pill_class": "w-12",
+        "avatar": "../images/pf-user6.webp",
+        "alt": "John Urbank",
+        "name": "Daniel Hemmati",
+        "score": "6 👏",
+        "score_badge": false
+      },
+      {
+        "id": 8,
+        "pill_class": "w-13",
+        "avatar": "../images/pf-user7.webp",
+        "alt": "John Urbank",
+        "name": "Jankees van Woezik",
+        "score": "6 👏",
+        "score_badge": false
+      },
+      {
+        "id": 9,
+        "pill_class": "w-14",
+        "avatar": "../images/pf-user8.webp",
+        "alt": "John Urbank",
+        "name": "Greg Raileanu",
+        "score": "5 👏",
+        "score_badge": false
+      },
+      {
+        "id": 10,
+        "pill_class": "w-15",
+        "avatar": "../images/pf-user9.webp",
+        "alt": "John Urbank",
+        "name": "Diogo Matos",
+        "score": "5 👏",
+        "score_badge": false
+      }
+    ]
+  }
+}
